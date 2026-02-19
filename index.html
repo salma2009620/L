@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>سلمى ❤️ أنا آسف</title>
+
+  <!-- Google Fonts: خطوط عربية حلوة -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 للأيقونات والقلوب -->
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+    }
+
+    body {
+
+      background: linear-gradient(145deg, #ffdde1 0%, #f9c9d2 100%);
+
+      min-height: 100vh;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      font-family: 'Cairo', 'Amiri', sans-serif;
+
+      padding: 1rem;
+
+      margin: 0;
+
+      position: relative;
+
+      overflow-x: hidden;
+
+    }
+
+    /* الخلفية فيها قلوب صغيرة وردية */
+
+    body::before {
+
+      content: "💖💕💗💓💘";
+
+      position: absolute;
+
+      top: 10px;
+
+      left: 0;
+
+      width: 100%;
+
+      font-size: 24px;
+
+      opacity: 0.15;
+
+      white-space: nowrap;
+
+      animation: floatClouds 20s linear infinite;
+
+      pointer-events: none;
+
+    }
+
+    @keyframes floatClouds {
+
+      0% { transform: translateX(-10%); }
+
+      100% { transform: translateX(100%); }
+
+    }
+
+    .card {
+
+      max-width: 700px;
+
+      width: 100%;
+
+      background: rgba(255, 245, 247, 0.85);
+
+      backdrop-filter: blur(5px);
+
+      border-radius: 60px 60px 80px 80px;
+
+      box-shadow: 0 20px 40px rgba(236, 118, 142, 0.3), 0 0 0 8px #ffe2e8 inset;
+
+      padding: 2.5rem 2rem;
+
+      text-align: center;
+
+      border: 3px solid white;
+
+      transition: all 0.3s ease;
+
+      position: relative;
+
+      z-index: 10;
+
+    }
+
+    h1 {
+
+      font-size: 4rem;
+
+      font-weight: 900;
+
+      color: #b13e5c;
+
+      text-shadow: 5px 5px 0 #ffb6c1, 8px 8px 10px rgba(0,0,0,0.05);
+
+      margin-bottom: 0.2rem;
+
+      letter-spacing: -1px;
+
+      line-height: 1.2;
+
+    }
+
+    h1 i {
+
+      font-size: 3.5rem;
+
+      color: #ff4d6d;
+
+      margin: 0 5px;
+
+    }
+
+    .sub-message {
+
+      font-size: 1.8rem;
+
+      color: #7c3f4f;
+
+      background: #fff0f3;
+
+      display: inline-block;
+
+      padding: 0.4rem 2rem;
+
+      border-radius: 60px;
+
+      font-weight: 700;
+
+      margin-bottom: 1.5rem;
+
+      box-shadow: 0 5px 0 #f5bac6;
+
+      transform: rotate(-1deg);
+
+      border: 2px dashed #ff99aa;
+
+    }
+
+    .speech-bubble {
+
+      background: white;
+
+      padding: 1.5rem;
+
+      border-radius: 50px 50px 50px 15px;
+
+      margin: 1.5rem 0 2rem;
+
+      box-shadow: 0 12px 0 #ffb3c6, 0 5px 15px rgba(255, 80, 120, 0.3);
+
+      position: relative;
+
+      font-size: 1.9rem;
+
+      font-weight: 700;
+
+      color: #9e3c53;
+
+      min-height: 100px;
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      border: 3px solid #ffe2e8;
+
+      transition: 0.2s;
+
+      word-break: break-word;
+
+    }
+
+    .speech-bubble i {
+
+      margin: 0 10px;
+
+      color: #ff4f7e;
+
+      font-size: 2.2rem;
+
+    }
+
+    /* شبكة القلوب السحرية (الاختصارات الكثيرة) */
+
+    .hearts-grid {
+
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 1.2rem;
+
+      margin: 2.5rem 0 2rem;
+
+    }
+
+    .heart-btn {
+
+      background: #ffe8ed;
+
+      border: 4px solid white;
+
+      border-radius: 30px;
+
+      padding: 1rem 0.5rem;
+
+      font-size: 2.8rem;
+
+      color: #f04d6b;
+
+      cursor: pointer;
+
+      transition: 0.2s;
+
+      box-shadow: 0 7px 0 #da7e96, 0 10px 20px rgba(210, 70, 100, 0.3);
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      line-height: 1;
+
+      aspect-ratio: 1/1;
+
+    }
+
+    .heart-btn:hover {
+
+      transform: scale(1.07) translateY(-5px);
+
+      background: #ffd9e2;
+
+      color: #c13b58;
+
+      box-shadow: 0 9px 0 #b85f7a, 0 15px 25px #ffb6c1;
+
+    }
+
+    .heart-btn:active {
+
+      transform: translateY(5px);
+
+      box-shadow: 0 2px 0 #b85f7a;
+
+    }
+
+    /* الأزرار السريعة (الاختصارات التانية) */
+
+    .shortcuts-panel {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      justify-content: center;
+
+      gap: 1rem;
+
+      margin: 2rem 0 1rem;
+
+    }
+
+    .shortcut-btn {
+
+      background: #ffd3db;
+
+      border: none;
+
+      border-radius: 80px;
+
+      padding: 0.8rem 1.5rem;
+
+      font-size: 1.6rem;
+
+      font-weight: 700;
+
+      color: #8f3f55;
+
+      box-shadow: 0 5px 0 #c3798d, 0 8px 15px #fbb6c5;
+
+      cursor: pointer;
+
+      transition: 0.1s;
+
+      border: 2px solid white;
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 10px;
+
+      font-family: 'Cairo', sans-serif;
+
+    }
+
+    .shortcut-btn i {
+
+      font-size: 2rem;
+
+    }
+
+    .shortcut-btn:hover {
+
+      background: #ffc4d2;
+
+      transform: scale(0.97);
+
+    }
+
+    .forgive-area {
+
+      margin-top: 2rem;
+
+    }
+
+    #forgiveBtn {
+
+      background: #ff90a5;
+
+      border: none;
+
+      font-size: 2.2rem;
+
+      font-weight: 900;
+
+      padding: 1.3rem 2.8rem;
+
+      border-radius: 120px;
+
+      color: white;
+
+      text-shadow: 2px 2px 0 #a13552;
+
+      box-shadow: 0 12px 0 #9f4d65, 0 15px 25px #f28b9f;
+
+      cursor: pointer;
+
+      transition: 0.1s;
+
+      border: 4px solid #ffeef2;
+
+      letter-spacing: 1px;
+
+      width: 100%;
+
+    }
+
+    #forgiveBtn:hover {
+
+      background: #ff7f98;
+
+      transform: translateY(-3px);
+
+      box-shadow: 0 15px 0 #9f4d65, 0 20px 30px #f06f89;
+
+    }
+
+    #forgiveBtn:active {
+
+      transform: translateY(6px);
+
+      box-shadow: 0 6px 0 #9f4d65;
+
+    }
+
+    .key-hint {
+
+      margin-top: 2rem;
+
+      background: #ffecf0;
+
+      padding: 1rem;
+
+      border-radius: 50px;
+
+      font-size: 1.3rem;
+
+      color: #a04c60;
+
+      border: 2px dotted #ffa5b9;
+
+    }
+
+    .key-hint i {
+
+      background: #ffb8ca;
+
+      padding: 0.3rem 0.8rem;
+
+      border-radius: 30px;
+
+      font-style: normal;
+
+      margin: 0 3px;
+
+      font-weight: 900;
+
+      color: #6b2e3f;
+
+    }
+
+    .counter {
+
+      font-size: 1.5rem;
+
+      background: #ffd9e2;
+
+      display: inline-block;
+
+      padding: 0.3rem 1.5rem;
+
+      border-radius: 50px;
+
+      margin-top: 1rem;
+
+      font-weight: 700;
+
+      color: #952d4a;
+
+    }
+
+    /* القلوب الطايرة (confetti) */
+
+    .floating-heart {
+
+      position: fixed;
+
+      font-size: 2.5rem;
+
+      user-select: none;
+
+      pointer-events: none;
+
+      z-index: 9999;
+
+      animation: flyUp 3s ease-out forwards;
+
+    }
+
+    @keyframes flyUp {
+
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+
+      100% { transform: translateY(-300px) rotate(40deg); opacity: 0; }
+
+    }
+
+    footer {
+
+      margin-top: 1.8rem;
+
+      font-size: 1.3rem;
+
+      color: #ce7f93;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="card" id="mainCard">
+
+  <h1>
+
+    <i class="fas fa-heart"></i> آسف يا سلمى <i class="fas fa-heart"></i>
+
+  </h1>
+
+  <div class="sub-message">
+
+    <i class="fas fa-heart-broken"></i> وحشتيني أوي أوي <i class="fas fa-heart"></i>
+
+  </div>
+
+  <!-- المكان اللي تظهر فيه الرسايل -->
+
+  <div class="speech-bubble" id="messageBox">
+
+    <i class="fa-regular fa-heart"></i> أضغطي على أي قلب <i class="fa-regular fa-heart"></i>
+
+  </div>
+
+  <!-- اختصار رقم 1: القلوب الكثيرة (كل واحد بيطلع رسالة) -->
+
+  <div class="hearts-grid" id="heartGrid">
+
+    <!-- هيتولد 8 قلوب بالجافاسكريبت عشان أحط رسايل مختلفه، بس حكتبهم يدوي كمان عشان يشتغل فوراً -->
+
+  </div>
+
+  <!-- اختصار رقم 2: أزرار سريعة (كيبورد وضغطات) -->
+
+  <div class="shortcuts-panel" id="shortcutPanel">
+
+    <button class="shortcut-btn" id="quickKiss"><i class="fa-regular fa-face-grin-hearts"></i> بوسة (B)</button>
+
+    <button class="shortcut-btn" id="quickHug"><i class="fas fa-hands"></i> حضن (H)</button>
+
+    <button class="shortcut-btn" id="quickMessage"><i class="fa-regular fa-message"></i> رسالة (M)</button>
+
+    <button class="shortcut-btn" id="quickGift"><i class="fa-solid fa-gift"></i> هدية (G)</button>
+
+    <button class="shortcut-btn" id="quickFlower"><i class="fa-solid fa-leaf"></i> وردة (W)</button>
+
+  </div>
+
+  <!-- زر التسامح الكبير وعداد -->
+
+  <div class="forgive-area">
+
+    <button id="forgiveBtn"><i class="fa-regular fa-heart"></i> أضغطي هنا لو سامحتيني <i class="fa-regular fa-heart"></i></button>
+
+  </div>
+
+  <div class="counter" id="clickCounter">عدد المرات الندمان: 0 ❤️</div>
+
+  <!-- hint الكيبورد -->
+
+  <div class="key-hint">
+
+    <i class="fa-regular fa-keyboard"></i> اختصارات الكيبورد: 
+
+    <i>S</i> آسف <i>B</i> بوسة <i>H</i> حضن <i>M</i> رسالة <i>G</i> هدية <i>W</i> وردة <i>💖</i> أكتبي SALMA
+
+  </div>
+
+  <footer>
+
+    يا أحلى سلمى في الدنيا 💗
+
+  </footer>
+
+</div>
+
+<script>
+
+  (function() {
+
+    // ------ بنك الرسايل بالمصري (كثيرة ومتنوعة) ------
+
+    const messages = [
+
+      "آسف يا قمر الدنيا 🥺❤️",
+
+      "غلطتي كانت كبيرة بس حبك أكبر",
+
+      "من غيرك بحس إني تايه 🥀",
+
+      "سامحيني بقى يا أجمل بنوتة",
+
+      "ندمان والله ومش هيتكرر",
+
+      "عايز أرضيكي بأي طريقة",
+
+      "بوسة على خدك تكفي؟ 😘",
+
+      "أنتي ملكة وإحساسي فشل",
+
+      "وحشتيني أوي أوي يا حبيبتي",
+
+      "هاتي إيدك نتصالح",
+
+      "قلبي وجعني من غيرك",
+
+      "آسف على كل حرف زعلك",
+
+      "من غيرك الدنيا وحشة أوي",
+
+      "يا عسل يا أجمل حاجة",
+
+      "تعالي نتصالح وننسى",
+
+      "بوسة بوسة بوسة 💋",
+
+      "أنتي نور عينيا وسعادة قلبي",
+
+      "هاتي بوسة سريعة 😚",
+
+      "مش قصدى أزعلك أبداً",
+
+      "سامحتيني؟ وعد هكون أحسن",
+
+    ];
+
+    // رسايل خاصة للاختصارات
+
+    const shortcutMessages = {
+
+      kiss: "بوسة على خدك يا سلمى 😚❤️",
+
+      hug: "تعالي في حضني (وحشاني حضنك) 🫂",
+
+      message: "بحبك يا أجمل حاجة في حياتي 💌",
+
+      gift: "هدية ليكي: قلبي كله ❤️🎁",
+
+      flower: " أجمل وردة لسلمى فقط 🌹🥰",
+
+      sorry: "آسف آسف آسف يا روحي 🥺",
+
+    };
+
+    // ------ عناصر الصفحة ------
+
+    const messageBox = document.getElementById('messageBox');
+
+    const heartGrid = document.getElementById('heartGrid');
+
+    const clickCounterSpan = document.getElementById('clickCounter');
+
+    const forgiveBtn = document.getElementById('forgiveBtn');
+
+    // متغيرات العد
+
+    let clickCount = 0;
+
+    const maxCountForSpecial = 10; // رسالة خاصة بعد 10 ضغطات
+
+    // دالة لعرض رسالة في الفقاعة
+
+    function displayMessage(msg) {
+
+      messageBox.innerHTML = `<i class="fa-solid fa-heart" style="color: #ff4f7e;"></i> ${msg} <i class="fa-solid fa-heart" style="color: #ff4f7e;"></i>`;
+
+    }
+
+    // تحديث عداد الندم
+
+    function updateCounter() {
+
+      clickCounterSpan.innerText = `عدد المرات الندمان: ${clickCount} ❤️`;
+
+      if (clickCount === maxCountForSpecial) {
+
+        displayMessage("❤️❤️ يا سلام لو سامحتيني هتبقى أجمل لحظة ❤️❤️");
+
+        // كمان نضيف قلب طاير احتفالاً
+
+        for (let i = 0; i < 6; i++) createFloatingHeart();
+
+      }
+
+    }
+
+    // إنشاء قلوب طايرة (فرحة)
+
+    function createFloatingHeart() {
+
+      const heart = document.createElement('div');
+
+      heart.className = 'floating-heart';
+
+      heart.innerHTML = '❤️🧡💛💚💙💜🤍'.charAt(Math.floor(Math.random() * 7));
+
+      heart.style.left = Math.random() * 100 + '%';
+
+      heart.style.top = (window.innerHeight - 100) + 'px';
+
+      heart.style.fontSize = (Math.random() * 30 + 25) + 'px';
+
+      heart.style.animationDuration = (Math.random() * 2 + 2) + 's';
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => heart.remove(), 3000);
+
+    }
+
+    // رشّة قلوب كتير (عند التسامح)
+
+    function forgiveShower() {
+
+      for (let i = 0; i < 25; i++) {
+
+        setTimeout(createFloatingHeart, i * 70);
+
+      }
+
+      displayMessage("أخييييراً سامحتيني! ❤️❤️ بحبك أوي يا سلمى");
+
+    }
+
+    // رسالة عشوائية من المصفوفة
+
+    function randomMessage() {
+
+      return messages[Math.floor(Math.random() * messages.length)];
+
+    }
+
+    // معالج ضغط القلب (يزود العداد ويعرض رسالة)
+
+    function handleHeartClick(event) {
+
+      const heartBtn = event.currentTarget;
+
+      // رسالة عشوائية او ممكن ناخد رسالة مخصصة من data-attribute
+
+      const customMsg = heartBtn.getAttribute('data-message');
+
+      const msg = customMsg || randomMessage();
+
+      displayMessage(msg);
+
+      clickCount++;
+
+      updateCounter();
+
+      // تأثير بسيط: تغيير لون القلب لمدة لحظة
+
+      heartBtn.style.transform = 'scale(1.2)';
+
+      setTimeout(() => heartBtn.style.transform = '', 200);
+
+      // لو وصلت لرقم معين نضيف حاجة حلوة
+
+      if (clickCount === 7) {
+
+        displayMessage("ياااااه، كل ضغطة بتحبني أكتر؟ 😳❤️");
+
+      }
+
+    }
+
+    // ------ توليد القلوب (8 قلوب ببيانات مختلفة) ------
+
+    // مجموعة رسايل مخصصة لبعض القلوب (تاني)
+
+    const specialHeartMessages = [
+
+      "دايماً ضحكتك أجمل حاجة 🌸",
+
+      "سلمى أجمل اسم في الدنيا",
+
+      "عيونك حلوه قوي 💕",
+
+      "أنا آسف على الأيام اللي فاتت",
+
+      "هخليكي مبسوطة وعد ✨",
+
+      "بفكر فيكي دلوقتي 💭",
+
+      "وحشاني ضحكتك 🥺",
+
+      "أحلى بنوتة في مصر كلها",
+
+    ];
+
+    for (let i = 0; i < 8; i++) {
+
+      const heart = document.createElement('div');
+
+      heart.className = 'heart-btn';
+
+      heart.innerHTML = '❤️';
+
+      heart.setAttribute('data-message', specialHeartMessages[i % specialHeartMessages.length]);
+
+      heart.addEventListener('click', handleHeartClick);
+
+      heartGrid.appendChild(heart);
+
+    }
+
+    // كمان نضيف قلب تاسع مميز
+
+    const extraHeart = document.createElement('div');
+
+    extraHeart.className = 'heart-btn';
+
+    extraHeart.innerHTML = '💖';
+
+    extraHeart.setAttribute('data-message', 'أنا آسف من كل قلبي يا أحلى سلمى 💖');
+
+    extraHeart.addEventListener('click', handleHeartClick);
+
+    heartGrid.appendChild(extraHeart);
+
+    // ------ الأزرار السريعة (اختصارات) ------
+
+    document.getElementById('quickKiss').addEventListener('click', () => {
+
+      displayMessage(shortcutMessages.kiss);
+
+      createFloatingHeart();
+
+    });
+
+    document.getElementById('quickHug').addEventListener('click', () => {
+
+      displayMessage(shortcutMessages.hug);
+
+      for (let i=0;i<3;i++) createFloatingHeart();
+
+    });
+
+    document.getElementById('quickMessage').addEventListener('click', () => {
+
+      displayMessage(shortcutMessages.message);
+
+    });
+
+    document.getElementById('quickGift').addEventListener('click', () => {
+
+      displayMessage(shortcutMessages.gift);
+
+      createFloatingHeart();
+
+    });
+
+    document.getElementById('quickFlower').addEventListener('click', () => {
+
+      displayMessage(shortcutMessages.flower);
+
+      createFloatingHeart();
+
+    });
+
+    // ------ زر التسامح الكبير ------
+
+    forgiveBtn.addEventListener('click', () => {
+
+      forgiveShower();
+
+      clickCount += 3; // عشان يدل على السعادة 😂
+
+      updateCounter();
+
+    });
+
+    // ------ اختصارات الكيبورد (الاختصارات الحقيقية) ------
+
+    window.addEventListener('keydown', (e) => {
+
+      const key = e.key.toLowerCase();
+
+      // منع تكرار الكتابة في حاجات تانية
+
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+
+      if (key === 's') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.sorry);
+
+        clickCount++; updateCounter();
+
+      } else if (key === 'b') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.kiss);
+
+        createFloatingHeart();
+
+        clickCount++; updateCounter();
+
+      } else if (key === 'h') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.hug);
+
+        for (let i=0;i<2;i++) createFloatingHeart();
+
+        clickCount++; updateCounter();
+
+      } else if (key === 'm') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.message);
+
+        clickCount++; updateCounter();
+
+      } else if (key === 'g') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.gift);
+
+        createFloatingHeart();
+
+        clickCount++; updateCounter();
+
+      } else if (key === 'w') {
+
+        e.preventDefault();
+
+        displayMessage(shortcutMessages.flower);
+
+        createFloatingHeart();
+
+        clickCount++; updateCounter();
+
+      }
+
+      // رسالة سرية لو كتبت salma
+
+      if (key === 's' || key === 'a' || key === 'l' || key === 'm' || key === 'a') {
+
+        // مش هنعمل حاجة متكررة، بس لو تكتب حروف متتالية؟
+
+        // نجمع الحروف بطريقة بسيطة
+
+        if (!window.secretBuffer) window.secretBuffer = '';
+
+        window.secretBuffer += key;
+
+        if (window.secretBuffer.length > 5) window.secretBuffer = window.secretBuffer.slice(-5);
+
+        if (window.secretBuffer === 'salma' || window.secretBuffer === 'SALMA' || window.secretBuffer === 'Salma') {
+
+          displayMessage('💖💖 سلمى ... بحبك أوي أوي أوي 💖💖');
+
+          for (let i=0;i<10;i++) createFloatingHeart();
+
+          window.secretBuffer = '';
+
+          clickCount+=5; updateCounter();
+
+        }
+
+      }
+
+    });
+
+    // لمسة جمال: عند تحميل الصفحة نكتب رسالة لطيفة
+
+    window.addEventListener('load', () => {
+
+      displayMessage('آسف يا قمر .. أنا في إنتظارك 🥺❤️');
+
+    });
+
+    // إضافة بعض الحركات عشان تبقى interactive أكتر
+
+    const allHearts = document.querySelectorAll('.heart-btn');
+
+    allHearts.forEach(h => {
+
+      h.addEventListener('mouseenter', () => {
+
+        h.style.transform = 'scale(1.1) rotate(5deg)';
+
+      });
+
+      h.addEventListener('mouseleave', () => {
+
+        h.style.transform = '';
+
+      });
+
+    });
+
+  })();
+
+</script>
+
+<!-- تصحيح بسيط: تأكيد ظهور الشبكة (لو متولدهاش) -->
+
+<noscript>
+
+  <div style="color:red;">JavaScript لازم يكون شغال عشان تظهر كل المفاجآت 🥺</div>
+
+</noscript>
+
+</body>
+
+</html>
